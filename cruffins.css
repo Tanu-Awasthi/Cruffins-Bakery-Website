@@ -1,0 +1,340 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  scroll-behavior: smooth;
+  font-family: "Poppins";
+ 
+}
+:root {
+  --bg-color: #11001C;
+  --second-bg-color: #101010;
+  --text-color: white;
+  --main-color: #DFFF00;
+}
+html {
+  font-size: 60%;
+  overflow-x: hidden;
+}
+body{
+    background: var(--bg-color) ;
+    color:var(--text-color);
+}
+.header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 30px 10%;
+    background:rgba(229, 227, 227, 0.3) ;
+    backdrop-filter: blur(10px) ;
+    
+    backdrop-filter: blur(10px) ;
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    z-index:1000 ;
+}
+#menu-icon{
+    font-size:3.5rem ;
+    color: var(--main-color);
+    display: none;
+}
+.logo{
+    
+    font-size: 3rem ;
+    color: #332421;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.logo:hover{
+    transform: scale(1.1);
+}
+span{
+    background-clip: text;
+    
+}
+.navbar a{
+    font-size:1.8rem ;
+    color:  #332421;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+    border-bottom: 3px solid  transparent;
+}
+.navbar a:hover{
+    color: gray;
+    text-shadow: 
+    0 0 5px #fff,
+    0 0 10px #fff;
+    border-bottom: 3px solid var(--text-color);
+    
+}
+.gradient-btn{
+    font-size:1.8rem ;
+    padding: 1rem 2rem;
+    border-radius:3rem  ;
+    background-color:  #332421;
+    letter-spacing:1px ;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    color:#FFFBCD;
+    border: none;
+    text-wrap: nowrap;
+}
+.gradient-btn.hover{
+    transform: scale(1.05);
+}
+section{
+    min-height: 100vh;
+    padding: 10rem 15%;
+}
+.home{
+    display: flex;
+
+    margin-bottom: 0;
+    
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     background-image: url(bakery.jpg);
+}
+.home-content{
+    display: flex;
+    flex-direction: column;
+    align-items:flex-end ;
+    
+}
+
+.left-content{
+height: 300px;
+ width: 500px;
+ padding: 20px;
+ background:rgba(229, 227, 227, 0.3) ;
+    backdrop-filter: blur(10px) ;
+ border-radius: 20px;
+ position: absolute;
+
+
+left: 30%;
+top: 35%;
+
+}
+
+
+.left-content h1{
+display: flex;
+justify-content: center;
+align-items: center;
+padding-left: 30px;
+padding-top: 20px;
+font-size: 60px;
+color:   #332421;
+}
+  .left-content p{
+    display: flex;
+justify-content: center;
+align-items: center;
+padding-left: 30px;
+padding-top: 20px;
+font-size: 20px;
+color:   #332421;
+  
+  }
+
+
+.social-icons {
+   position: absolute;
+   bottom: 20px;
+  right: 25px;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  gap: 15px;
+ z-index: 1000;
+}
+.social-icons a{
+    
+   font-size: 1.5rem;
+    padding: 1rem;
+    background: transparent;
+    border: 2px solid var(--text-color);
+    border-radius: 50%;
+    color: var(--text-color);
+    margin: 3rem 0.5rem;
+    transition: 0.3s ease-in-out;
+
+    box-shadow: 0 0 60px
+    rgba(249,230,102,0.8);
+
+}
+.social-icons a:hover{
+    color: var(--text-color);
+    background-color: transparent;
+    transform: scale(1.2)translateY(-5px);
+    box-shadow: 0 0 25px var(--text-color);
+}
+ 
+
+.about{
+    padding: 50px;
+    gap: 10rem;
+    background-color: #FFFBCD;
+    z-index: 1000;
+}
+.about-Visit h2{
+ display: flex;
+justify-content: center;
+align-items: center;
+padding-left: 30px;
+padding-top: 20px;
+font-size: 60px;
+color:   #332421;
+}
+.about-Visit p{
+     display: flex;
+justify-content: center;
+align-items: center;
+padding-left: 30px;
+padding-top: 20px;
+font-size: 20px;
+color:   #332421;;
+}
+
+
+.card-container{
+
+display: flex;
+
+justify-content: space-around;
+
+flex-wrap: wrap;
+
+margin-top: 100px;
+
+}
+
+.card{
+
+width:325px;
+
+background-color: wheat;
+
+border-radius: 8px;
+
+overflow: hidden;
+
+box-shadow: 0px 2px 4px rgba(0,0,0,0.2);
+
+margin:20px;
+}
+
+
+.card img{
+
+width:100%;
+
+height: auto;
+
+}
+
+.card-content{
+
+padding:16px;
+color:#332421 ;
+
+}
+
+.card-content h3{
+
+font-size: 35px;
+
+margin-bottom: 8px;
+
+}
+
+
+
+.card-content p{
+
+font-size: 20px;
+}
+
+.heading{
+    text-align: center;
+    font-size: 7rem ;
+    margin: 5rem 0;
+}
+
+
+    
+
+.Visit{
+    background-image: url(bakery_back.jpg);
+    height: 800px;
+   
+   
+}
+.Visit h2{
+    margin-bottom: 3rem;
+    color: #332421 ;
+
+}
+.Visit form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 5rem 0;
+    text-align: center;
+}
+.Visit form .input-box input,
+.Visit form textarea{
+    width: 100%;
+    padding: 2.5rem;
+    font-size: 1.8rem;
+    color: #332421 ;
+    background-color:#FFFBCD ;
+    border-radius: 20px;
+    border: 2px solid #332421 ;
+    margin: 1.5rem 0;
+    resize: none;
+}
+
+
+.footer{
+    background-color:  #FFFBCD;
+    padding: 50px 0;
+    color: #332421;
+
+}
+.footer .social-icon{
+    text-align: center;
+ 
+}
+.footer ul{
+    text-align: center;
+    font-size: 1.8rem;
+}
+.footer ul li{
+    display: inline-block;
+    margin-left: 20px;
+}
+.footer ul li a{
+    color: #332421;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease-in-out;
+}
+.footer ul li a:hover{
+    border-bottom: 3px solid var(--text-color);
+    
+}
+.footer .copyright{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 16px;
+}
